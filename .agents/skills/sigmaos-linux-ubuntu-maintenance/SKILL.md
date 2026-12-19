@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-ubuntu-maintenance
-description: Maintain SigmaOS-linux-ubuntu (system): SigmaOS component: SigmaOS-linux-ubuntu
+description: "Maintain SigmaOS-linux-ubuntu (system): SigmaOS component: SigmaOS-linux-ubuntu"
 ---
 
 # SigmaOS-linux-ubuntu Maintenance & Parity Skill
