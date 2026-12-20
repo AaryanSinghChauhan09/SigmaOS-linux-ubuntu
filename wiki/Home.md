@@ -1,6 +1,6 @@
 # SigmaOS-linux-ubuntu
 
-SigmaOS component: SigmaOS-linux-ubuntu
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
