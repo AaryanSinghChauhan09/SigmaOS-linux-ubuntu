@@ -1,9 +1,9 @@
 # SigmaOS-linux-ubuntu
 
 - **Description:** Linux distribution persona for SigmaOS
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~239 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-linux-ubuntu`
 
 ## Quick start
