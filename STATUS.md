@@ -62,11 +62,18 @@ Architectural and reliability patterns inspired by mature open-source components
 2. Add comprehensive CLI integration tests covering invalid flags, stdin/stdout pipes, and non-zero failure paths.
 3. Publish shell completions, manpages, and clean `wiki/` documentation.
 
+### Debian-Track Readiness (Debian/Mint-style stability)
+
+Ubuntu shares Debian's userland (apt, systemd, deb822, glibc); persona
+configuration for the trixie edition should reuse the same
+`/etc/os-release`-style identity plumbing, keeping SigmaOS branding
+consistent across Debian-family tracks.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
 
-- **Declared maturity:** `implemented`
+- **Declared maturity:** `Implemented`
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
