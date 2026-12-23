@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-linux-ubuntu` code, tests, manifests,
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 3 |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-linux-ubuntu" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
